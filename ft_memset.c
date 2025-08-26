@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjaradat <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: kjaradat <kjaradat@student.42amman.com>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/10 19:13:25 by kjaradat          #+#    #+#             */
 /*   Updated: 2025/08/10 19:13:25 by kjaradat         ###   ########.fr       */

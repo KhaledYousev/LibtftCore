@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strrchr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjaradat <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: kjaradat <kjaradat@student.42amman.com>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/17 17:40:31 by kjaradat          #+#    #+#             */
 /*   Updated: 2025/08/17 17:40:31 by kjaradat         ###   ########.fr       */
