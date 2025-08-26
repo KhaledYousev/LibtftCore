@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strncmp.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjaradat <kjaradat@student.42amman.com>                    +#+  +:+       +#+        */
+/*   By: kjaradat <kjaradat@student.42amman.com>   +#+   +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/26 15:03:01 by kjaradat          #+#    #+#             */
 /*   Updated: 2025/08/26 15:03:01 by kjaradat         ###   ########.fr       */
